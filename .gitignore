@@ -1,0 +1,46 @@
+# ViPlanner checkpoints (download separately)
+checkpoints/*.pt
+checkpoints/*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ROS2 build artifacts
+install/
+log/
+
+# OS
+.DS_Store
+Thumbs.db

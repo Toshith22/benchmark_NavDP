@@ -1,0 +1,26 @@
+# ViPlanner ROS2 Parameters
+viplanner_node:
+  ros__parameters:
+    # Model paths (relative to benchmark_NavDP folder)
+    checkpoint_path: "" # Set via launch file
+    mask2former_path: "" # Set via launch file
+
+    # Device
+    device: "cuda:0"
+
+    # Planning parameters
+    planning_rate: 5.0 # Hz
+    goal_tolerance: 0.5 # meters
+
+path_follower_node:
+  ros__parameters:
+    # Control parameters
+    lookahead_distance: 0.5 # meters
+    max_linear_velocity: 0.5 # m/s
+    max_angular_velocity: 1.0 # rad/s
+    goal_tolerance: 0.2 # meters
+    control_rate: 20.0 # Hz
+
+    # PID gains
+    linear_kp: 0.5
+    angular_kp: 1.5
